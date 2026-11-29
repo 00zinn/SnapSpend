@@ -1,6 +1,0 @@
-{
-  "summary":  "Kế hoạch bổ sung hẹn giờ chụp bằng nhấn giữ nút chụp (3s → 5s → thường) với hiệu ứng đếm ngược mượt mà và menu nhấn giữ ảnh trong Lịch sử gồm Lưu ảnh vuông gốc về máy (MediaStore) và Xóa, đồng thời ẩn nút xóa góc ảnh để khung thẻ Locket gọn sạch tối đa.",
-  "updatedAt":  "2026-11-26T17:57:21.520740527Z",
-  "requestFeedback":  true,
-  "userFacing":  true
-}
