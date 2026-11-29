@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SnapSpend</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_capture">Capture photo</string>
+    <string name="cd_gallery">Choose from gallery</string>
+    <string name="cd_flip_camera">Switch camera</string>
+    <string name="cd_retake">Retake photo</string>
+    <string name="cd_delete">Delete expense</string>
+    <string name="cd_toggle_view">Switch layout</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_expense_photo">Expense photo</string>
+    <string name="cd_flash">Toggle flash</string>
+    <string name="cd_zoom">Toggle zoom</string>
+</resources>
